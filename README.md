@@ -8,6 +8,8 @@ Huge thanks to
 1. Ruffle [https://ruffle.rs](https://ruffle.rs)
 2. Internet Archive [http://web.archive.org](http://web.archive.org)
 3. The 2016 scratch team
+4. Classicmc-Studios
+5. People who contributed.
 
 ### Why does this exist?
 
