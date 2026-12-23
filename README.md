@@ -2,7 +2,7 @@
 
 > A __Fully__ featured Scratch 2.0 editor right in your browser!
 
-[Open the Editor](https://classicmc-studios.github.io/Scratch2/index.html)
+[Open the Editor](https://keyethewizard.github.io/Scratch2/editor.html)
 
 Huge thanks to
 1. Ruffle [https://ruffle.rs](https://ruffle.rs)
